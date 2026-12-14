@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2W08B3TCZ5"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2W08B3TCZ5');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="International Trade master’s course materials by Lasha Chochua at ISET: lecture slides, recitations, and computational labs.">
+    <title>International Trade | Lasha Chochua</title>
+    <link rel="icon" type="image/png" href="profile-pic-5.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f0f0;
+            color: #2b2b2b;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, #0d47c4 0%, #1a6dd4 100%);
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            z-index: 100;
+        }
+
+        nav {
+            position: fixed;
+            top: 55px;
+            left: 0;
+            right: 0;
+            background-color: #2b2b2b;
+            text-align: center;
+            padding: 10px;
+            z-index: 100;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 18px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover { color: #fff; }
+
+        nav a.active {
+            color: #fff;
+            border-bottom: 2px solid #7eb3ff;
+            padding-bottom: 2px;
+        }
+
+        main {
+            flex: 1;
+            width: min(1000px, calc(100% - 32px));
+            margin: 110px auto 15px;
+            padding: 36px 50px 46px;
+            background-color: #fff;
+            box-shadow: 0 2px 24px rgba(0, 0, 0, 0.10);
+            border-radius: 8px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: #1054ca;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-bottom: 24px;
+        }
+
+        .back-link:hover { text-decoration: underline; }
+
+        .course-intro {
+            border-bottom: 2px solid #e5e9f2;
+            padding-bottom: 28px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #2b2b2b;
+            font-size: 32px;
+            margin: 0 0 10px;
+        }
+
+        .course-meta {
+            color: #1054ca;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            margin: 0 0 14px;
+        }
+
+        .course-description {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+            color: #555;
+            font-size: 14px;
+            line-height: 1.5;
+            width: 100%;
+            margin: 0;
+        }
+
+        h2 {
+            color: #1054ca;
+            font-size: 16px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin: 32px 0 16px;
+        }
+
+        .materials {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .material-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            min-height: 126px;
+            border: 1px solid #e5e9f2;
+            border-left: 4px solid #1054ca;
+            border-radius: 8px;
+            padding: 17px;
+            color: inherit;
+            text-decoration: none;
+            transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+        }
+
+        .material-card:hover,
+        .material-card:focus-visible {
+            border-color: #b8c9e9;
+            box-shadow: 0 5px 18px rgba(16, 84, 202, 0.12);
+            transform: translateY(-2px);
+            outline: none;
+        }
+
+        .material-number {
+            display: grid;
+            place-items: center;
+            flex: 0 0 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: #eef3ff;
+            color: #1054ca;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .material-content { flex: 1; }
+
+        .material-title {
+            display: block;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin: 1px 0 7px;
+        }
+
+        .material-description {
+            display: block;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.45;
+            margin: 0;
+        }
+
+        .pdf-label {
+            color: #7a7a7a;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .supplementary .material-card { border-left-color: #6c8ebf; }
+
+        .section-note {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.55;
+            margin: 0 0 16px;
+        }
+
+        .recitation-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .recitation-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            border: 1px solid #e5e9f2;
+            border-left: 4px solid #2e9e6b;
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+
+        .recitation-number {
+            display: grid;
+            place-items: center;
+            flex: 0 0 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: #eaf7f1;
+            color: #247d56;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .recitation-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .recitation-title {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .recitation-label {
+            display: block;
+            color: #777;
+            font-size: 12px;
+            margin-top: 2px;
+        }
+
+        .recitation-links {
+            display: flex;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .recitation-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border: 1px solid #c9d5e8;
+            border-radius: 6px;
+            padding: 7px 10px;
+            color: #1054ca;
+            font-size: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+
+        .recitation-link:hover,
+        .recitation-link:focus-visible {
+            background-color: #1054ca;
+            border-color: #1054ca;
+            color: #fff;
+            outline: none;
+        }
+
+        .recitation-link.solution {
+            border-color: #b9ddcb;
+            color: #247d56;
+        }
+
+        .recitation-link.solution:hover,
+        .recitation-link.solution:focus-visible {
+            background-color: #247d56;
+            border-color: #247d56;
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2b2b2b;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                position: relative;
+                padding: 10px 0;
+                font-size: 18px;
+                letter-spacing: 1px;
+            }
+
+            nav {
+                position: relative;
+                top: 0;
+                margin-top: -5px;
+                padding: 8px 4px;
+            }
+
+            nav a { font-size: 15px; margin: 6px; }
+
+            main {
+                width: 90%;
+                margin: 20px auto;
+                padding: 24px 20px 30px;
+            }
+
+            h1 { font-size: 27px; }
+            .materials { grid-template-columns: 1fr; }
+
+            .recitation-row {
+                align-items: flex-start;
+                flex-wrap: wrap;
+            }
+
+            .recitation-info { flex-basis: calc(100% - 54px); }
+            .recitation-links { width: 100%; padding-left: 54px; flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+    <header>Lasha Chochua</header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html" class="active">Teaching</a>
+        <a href="examined-society.html">Reading Club</a>
+        <a href="interests.html">Interests</a>
+    </nav>
+
+    <main>
+        <a class="back-link" href="teaching.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Teaching</a>
+
+        <section class="course-intro">
+            <p class="course-meta">Master's course · ISET · 2026</p>
+            <h1>International Trade</h1>
+            <p class="course-description">This seven-week master's course covers the workhorse models of international trade and trade policy, from Ricardo and Heckscher–Ohlin to models of monopolistic competition, heterogeneous firms, and Eaton–Kortum. It develops structural gravity and general equilibrium analysis of trade policy, connecting theory with empirical and computational applications. Lecture slides, recitations with solutions, and computational labs are available below.</p>
+        </section>
+        <section aria-labelledby="lectures">
+            <h2 id="lectures">Lecture Slides</h2>
+            <div class="materials">
+                <a class="material-card" href="trade_master/week_1_lecture_1_2026.pdf" target="_blank" rel="noopener"><span class="material-number">1.1</span><span class="material-content"><span class="material-title">The Classical Ricardian Model</span><span class="material-description">Comparative advantage and trade driven by productivity differences.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_1_lecture_2_2026.pdf" target="_blank" rel="noopener"><span class="material-number">1.2</span><span class="material-content"><span class="material-title">Ricardian Model with a Continuum of Goods</span><span class="material-description">Specialization and trade across a continuum of goods.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_1_lecture_3_2026.pdf" target="_blank" rel="noopener"><span class="material-number">1.3</span><span class="material-content"><span class="material-title">Testing Ricardo</span><span class="material-description">Empirical evidence on comparative advantage.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_2_part_I_lecture_slides.pdf" target="_blank" rel="noopener"><span class="material-number">2.1</span><span class="material-content"><span class="material-title">Two-Good, Two-Factor Model</span><span class="material-description">Factor intensities, factor prices, and income distribution.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_2_part_II_lecture_slides.pdf" target="_blank" rel="noopener"><span class="material-number">2.2</span><span class="material-content"><span class="material-title">The Heckscher–Ohlin–Vanek Model</span><span class="material-description">Factor endowments and the factor content of trade.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_3_lecture_1_slides_2026.pdf" target="_blank" rel="noopener"><span class="material-number">3.1</span><span class="material-content"><span class="material-title">New Trade Theory: Krugman (1979)</span><span class="material-description">Increasing returns, monopolistic competition, and trade.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_3_lecture_2_slides_2026.pdf" target="_blank" rel="noopener"><span class="material-number">3.2</span><span class="material-content"><span class="material-title">New Trade Theory: Krugman (1980)</span><span class="material-description">Product differentiation and the home market effect.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_4_melitz_lecture_slides_2026.pdf" target="_blank" rel="noopener"><span class="material-number">4</span><span class="material-content"><span class="material-title">Heterogeneous Firms: Melitz (2003)</span><span class="material-description">Firm productivity, export selection, and gains from trade.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_5_lecture_slides_I_2026_27.pdf" target="_blank" rel="noopener"><span class="material-number">5.1</span><span class="material-content"><span class="material-title">Gains from Trade</span><span class="material-description">Welfare gains and compensation.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_5_lecture_slides_II_2026_27.pdf" target="_blank" rel="noopener"><span class="material-number">5.2</span><span class="material-content"><span class="material-title">Import Tariffs</span><span class="material-description">Welfare effects and the optimal tariff.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_5_lecture_slides_III_2026_27.pdf" target="_blank" rel="noopener"><span class="material-number">5.3</span><span class="material-content"><span class="material-title">Political Economy of Trade Policy</span><span class="material-description">Protection for sale.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_6_aton_Kortum_2002_slides_2026.pdf" target="_blank" rel="noopener"><span class="material-number">6</span><span class="material-content"><span class="material-title">Eaton and Kortum (2002)</span><span class="material-description">Quantitative Ricardian trade and trade costs.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_7_Lecture_A_Gravity_Microfoundations.pdf" target="_blank" rel="noopener"><span class="material-number">7A</span><span class="material-content"><span class="material-title">Structural Gravity: Microfoundations</span><span class="material-description">Demand, supply, and dynamics.</span></span><span class="pdf-label">PDF</span></a>
+                <a class="material-card" href="trade_master/week_7_Lecture_B_GE_Trade_Policy_Analysis.pdf" target="_blank" rel="noopener"><span class="material-number">7B</span><span class="material-content"><span class="material-title">General Equilibrium Trade Policy Analysis</span><span class="material-description">Structural gravity and trade-policy counterfactuals.</span></span><span class="pdf-label">PDF</span></a>
+            </div>
+        </section>
+        <section aria-labelledby="recitations">
+            <h2 id="recitations">Recitations and Solutions</h2>
+            <p class="section-note">Problem sets and their corresponding solutions.</p>
+            <div class="recitation-list">
+                <div class="recitation-row"><span class="recitation-number">01</span><span class="recitation-info"><span class="recitation-title">Ricardian Trade</span><span class="recitation-label">Recitation 1</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_1_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_1_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">02</span><span class="recitation-info"><span class="recitation-title">Factor Endowments and Factor Prices</span><span class="recitation-label">Recitation 2</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_2_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_2_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">03</span><span class="recitation-info"><span class="recitation-title">New Trade Theory</span><span class="recitation-label">Recitation 3</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_3_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_3_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">04</span><span class="recitation-info"><span class="recitation-title">Heterogeneous Firms</span><span class="recitation-label">Recitation 4</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_4_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_4_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">05</span><span class="recitation-info"><span class="recitation-title">Gains from Trade and Trade Policy</span><span class="recitation-label">Recitation 5</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_5_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_5_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">06</span><span class="recitation-info"><span class="recitation-title">Eaton–Kortum</span><span class="recitation-label">Recitation 6</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_6_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_6_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">07</span><span class="recitation-info"><span class="recitation-title">Structural Gravity and General Equilibrium</span><span class="recitation-label">Recitation 7</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/recitation_7_2026_MA.pdf" target="_blank" rel="noopener">Problem Set</a><a class="recitation-link solution" href="trade_master/recitation_7_solution_2026_MA.pdf" target="_blank" rel="noopener">Solutions</a></span></div>
+            </div>
+        </section>
+        <section aria-labelledby="labs">
+            <h2 id="labs">Computational Labs</h2>
+            <p class="section-note">Download the student notebooks and companion solutions. The CSV dataset below is for the gravity lab.</p>
+            <div class="recitation-list">
+                <div class="recitation-row"><span class="recitation-number">01</span><span class="recitation-info"><span class="recitation-title">Measuring Intra-Industry Trade: Grubel–Lloyd Index</span><span class="recitation-label">Jupyter notebook · IPYNB</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/lab_grubel_lloyd_baci.ipynb" download>Student Notebook</a><a class="recitation-link solution" href="trade_master/lab_grubel_lloyd_baci_solution.ipynb" download>Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">02</span><span class="recitation-info"><span class="recitation-title">Simulating Melitz</span><span class="recitation-label">Jupyter notebook · IPYNB</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/lab_melitz_simulations.ipynb" download>Student Notebook</a><a class="recitation-link solution" href="trade_master/lab_melitz_simulations_solutions.ipynb" download>Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">03</span><span class="recitation-info"><span class="recitation-title">Structural Gravity and Trade Policy</span><span class="recitation-label">R notebook · IPYNB</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/lab_Gravity_Masters_Student_R.ipynb" download>Student Notebook</a><a class="recitation-link solution" href="trade_master/lab_Gravity_Masters_Solution_R.ipynb" download>Solutions</a></span></div>
+                <div class="recitation-row"><span class="recitation-number">CSV</span><span class="recitation-info"><span class="recitation-title">Gravity Lab Dataset</span><span class="recitation-label">CSV data · 29.3 MB</span></span><span class="recitation-links"><a class="recitation-link" href="trade_master/lab_Gravity_Undergrads_Data.csv" download>Download CSV</a></span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 Lasha Chochua | All Rights Reserved.</footer>
+</body>
+</html>
